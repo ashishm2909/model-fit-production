@@ -2,6 +2,11 @@
 
 A static web app for exploring AI models, comparing benchmark evidence, estimating token costs, and getting a model shortlist for a project requirement.
 
+
+
+## Live Production Link 
+https://modelfit.devtocraft.workers.dev/
+
 ## Run locally
 
 You need Python 3 (or any static web server). From this folder:
