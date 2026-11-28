@@ -1,0 +1,6 @@
+.DS_Store
+*.log
+*.mp4
+.env
+.env.*
+modelfit-instagram-reels.mp4
