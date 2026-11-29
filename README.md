@@ -4,6 +4,10 @@ A static web app for exploring AI models, comparing benchmark evidence, estimati
 
 
 
+https://github.com/user-attachments/assets/e6f8d219-0339-4f43-bc86-48da18af86ed
+
+
+
 ## Live Production Link 
 https://modelfit.devtocraft.workers.dev/
 
